@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+target/
+out/
+build/
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+nbactions.xml
+
+# System and log files
+.DS_Store
+Thumbs.db
+*.log
